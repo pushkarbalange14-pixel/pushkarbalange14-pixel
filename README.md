@@ -5,21 +5,35 @@
 
 ## Tech stack
 
-**Frontend**
+### Frontend
 
-![HTML5](https://img.shields.io/badge/HTML5-123332?style=flat-square&logo=html5&logoColor=9af0d9) ![CSS3](https://img.shields.io/badge/CSS3-123332?style=flat-square&logo=css&logoColor=9af0d9) ![JavaScript](https://img.shields.io/badge/JavaScript-123332?style=flat-square&logo=javascript&logoColor=9af0d9) ![React](https://img.shields.io/badge/React-123332?style=flat-square&logo=react&logoColor=9af0d9)
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" width="38" height="38" alt="HTML5" title="HTML5">&emsp; &emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" width="38" height="38" alt="CSS3" title="CSS3">&emsp; &emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript">&emsp; &emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="38" height="38" alt="React" title="React"></p>
 
-**Backend & data**
+HTML5 · CSS3 · JavaScript · React
 
-![Node.js](https://img.shields.io/badge/Node.js-123332?style=flat-square&logo=nodedotjs&logoColor=9af0d9) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-123332?style=flat-square&logo=postgresql&logoColor=9af0d9) ![Supabase](https://img.shields.io/badge/Supabase-123332?style=flat-square&logo=supabase&logoColor=9af0d9)
+### Backend and data
 
-**Cloud & deployment**
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js" title="Node.js">&emsp; &emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL">&emsp; &emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/supabase/supabase-original.svg" width="38" height="38" alt="Supabase" title="Supabase"></p>
 
-![Cloudinary](https://img.shields.io/badge/Cloudinary-123332?style=flat-square&logo=cloudinary&logoColor=9af0d9) ![Vercel](https://img.shields.io/badge/Vercel-123332?style=flat-square&logo=vercel&logoColor=9af0d9)
+Node.js · PostgreSQL · Supabase
 
-**Languages & tools**
+### Cloud and deployment
 
-![C](https://img.shields.io/badge/C-123332?style=flat-square&logo=c&logoColor=9af0d9) ![C++](https://img.shields.io/badge/C%2B%2B-123332?style=flat-square&logo=cplusplus&logoColor=9af0d9) ![Git](https://img.shields.io/badge/Git-123332?style=flat-square&logo=git&logoColor=9af0d9) ![GitHub](https://img.shields.io/badge/GitHub-123332?style=flat-square&logo=github&logoColor=9af0d9) ![VS Code](https://img.shields.io/badge/VS%20Code-123332?style=flat-square&logo=visualstudiocode&logoColor=9af0d9) ![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-123332?style=flat-square)
+<p><img src="https://api.iconify.design/logos/cloudinary-icon.svg" width="38" height="38" alt="Cloudinary" title="Cloudinary">&emsp; &emsp;<img src="https://api.iconify.design/logos/vercel-icon.svg" width="38" height="38" alt="Vercel" title="Vercel"></p>
+
+Cloudinary · Vercel
+
+### Languages
+
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" width="38" height="38" alt="C" title="C">&emsp; &emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" title="C++"></p>
+
+C · C++
+
+### Developer tools
+
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git">&emsp; &emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/github/github-original.svg" width="38" height="38" alt="GitHub" title="GitHub">&emsp; &emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="38" height="38" alt="VS Code" title="VS Code">&emsp; &emsp;<img src="https://api.iconify.design/logos/microsoft-office.svg" width="38" height="38" alt="Microsoft Office" title="Microsoft Office"></p>
+
+Git · GitHub · VS Code · Microsoft Office
 
 ## Selected projects
 
