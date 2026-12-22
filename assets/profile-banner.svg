@@ -16,6 +16,10 @@
 <rect x="1" y="163" width="958" height="162" rx="17" fill="#0a131b" stroke="#29504f"/>
 <path d="M1 199h958" stroke="#29504f"/><circle cx="26" cy="181" r="4" fill="#ef9a91"/><circle cx="43" cy="181" r="4" fill="#efcd83"/><circle cx="60" cy="181" r="4" fill="#7ee6bb"/>
 <text x="480" y="187" text-anchor="middle" fill="#86acae" font-family="monospace" font-size="13">~/profile $ whoami</text>
-<g clip-path="url(#word)"><rect x="100" y="205" width="760" height="88" fill="url(#pixels)" opacity=".75"/><rect class="motion" x="90" y="204" width="85" height="90" fill="url(#pixels)" opacity=".9"><animate attributeName="x" from="90" to="870" dur="2.5s" repeatCount="3"/></rect></g>
-<rect class="motion" x="480" y="294" width="12" height="3" fill="#91f0d8"><animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="5"/></rect>
+<g clip-path="url(#word)">
+  <rect x="100" y="205" width="760" height="88" fill="url(#pixels)" opacity=".28"/>
+  <rect class="motion" x="100" y="205" width="760" height="88" fill="url(#pixels)" opacity=".72">
+    <animate attributeName="opacity" values=".72;.72;0;0;.72" keyTimes="0;.50;.65;.83;1" dur="2s" repeatCount="indefinite"/>
+  </rect>
+</g>
 </svg>
