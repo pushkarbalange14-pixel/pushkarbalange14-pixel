@@ -1,37 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title">
-  <title id="title">Pushkar Alange · Frontend development and interface design</title>
-  <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#101c30"/>
-      <stop offset="1" stop-color="#0b1020"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#243650" stroke-opacity=".55"/>
-    </pattern>
-    <clipPath id="frame"><rect width="960" height="240" rx="22"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="960" height="240" fill="url(#background)"/>
-    <rect x="620" width="340" height="240" fill="url(#grid)"/>
-    <g fill="none" stroke="#375575">
-      <path d="M606 178h55l27-55h58l28-63h135"/>
-      <path d="M644 207h72l36-49h55l30-43h72"/>
-      <path d="M703 43h35l36 17"/>
-    </g>
-    <g fill="#6ce7d7">
-      <circle cx="774" cy="60" r="5"/>
-      <circle cx="837" cy="115" r="4"/>
-      <circle cx="688" cy="123" r="3"/>
-    </g>
-    <style>
-      @media (prefers-reduced-motion: reduce) { .pulse { display: none; } }
-    </style>
-    <circle class="pulse" cx="774" cy="60" r="5" fill="none" stroke="#6ce7d7" opacity="0">
-      <animate attributeName="r" values="5;20;5" dur="3s" repeatCount="3"/>
-      <animate attributeName="opacity" values=".7;0;0" dur="3s" repeatCount="3"/>
-    </circle>
-    <path d="M56 59h42" stroke="#6ce7d7" stroke-width="3" stroke-linecap="round"/>
-    <text x="56" y="124" fill="#f1f6ff" font-family="system-ui, sans-serif" font-size="57" font-weight="700">Pushkar Alange</text>
-    <text x="58" y="171" fill="#aabbd3" font-family="system-ui, sans-serif" font-size="25">Frontend development · Interface design</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320">
+<title>Pushkar Alange</title>
+<defs>
+<radialGradient id="light" cx=".77" cy=".42" r=".64"><stop stop-color="#37234f"/><stop offset="1" stop-color="#110e1c"/></radialGradient>
+<linearGradient id="metal" x2="1" y2=".7"><stop stop-color="#ffd7ac"/><stop offset=".52" stop-color="#b690ff"/><stop offset="1" stop-color="#59477e"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="320" rx="20"/></clipPath>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#cab8ec" opacity=".24"/></pattern>
+</defs>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<g clip-path="url(#frame)">
+<rect width="960" height="320" fill="url(#light)"/><rect x="506" width="454" height="320" fill="url(#dots)"/>
+<g transform="translate(747 153)">
+<circle r="72" fill="#201830" stroke="#ae92e3" stroke-width="2"/>
+<circle r="54" fill="none" stroke="#725693" stroke-dasharray="2 6"/>
+<path d="M0-47 42 0 0 47-42 0Z M0-47V47 M-42 0H42" fill="url(#metal)" fill-opacity=".4" stroke="url(#metal)" stroke-width="2"/>
+<g transform="rotate(-30)">
+<ellipse rx="145" ry="60" fill="none" stroke="url(#metal)" stroke-width="2"/>
+<ellipse rx="170" ry="81" fill="none" stroke="#9c83c9" stroke-opacity=".4" stroke-dasharray="4 8"/>
+<circle cx="145" r="5" fill="#ffd7ac"/>
+<circle class="motion" r="6" fill="#f7deff"><animateMotion dur="4s" repeatCount="2" path="M145 0 A145 60 0 1 1 -145 0 A145 60 0 1 1 145 0"/></circle>
+</g></g>
+<path d="M52 52h52 M52 265h450" stroke="#a585c8" opacity=".6"/>
+<text x="52" y="138" fill="#fff4e9" font-family="Georgia,serif" font-size="76">Pushkar</text>
+<text x="52" y="223" fill="#fff4e9" font-family="Georgia,serif" font-size="94">Alange</text>
+</g></svg>
